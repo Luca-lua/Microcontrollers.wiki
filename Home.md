@@ -12,7 +12,7 @@
 - [ScematicEditor]() application to edit the logic connections of your project.
 
 ## Concepts
-- [Microcontroller setup]()
+- [Microcontroller setup](https://github.com/Luca-lua/Microcontrollers/wiki/Microcontroller-setup)
 - [Using logicgates]()
 - [ScematicEditor]()
 - [Enabling lua support]()
