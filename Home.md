@@ -11,7 +11,12 @@
 ### Other applications 
 - [ScematicEditor]() application to edit the logic connections of your project.
 
-### Concepts
-- [Base setup]() Microcontrollers and C# code only.
-- [Enabling lua support]() Configure your microcontroller to execute a lua file.
+## Concepts
+- [Microcontroller setup]()
 - [Using logicgates]()
+- [ScematicEditor]()
+- [Enabling lua support]()
+
+### Advanced
+- [Library structure]() 
+- [Creating custom logicgates]()
