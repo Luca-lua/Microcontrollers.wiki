@@ -11,6 +11,7 @@
 ### Other applications 
 - [ScematicEditor]() application to edit the logic connections of your project.
 
-### Documentation
-- [Setup]() Setup the environment.
-- [Input Components]() Different input components and logic gates documented.
+### Concepts
+- [Base setup]() Microcontrollers and C# code only.
+- [Enabling lua support]() Configure your microcontroller to execute a lua file.
+- [Using logicgates]()
