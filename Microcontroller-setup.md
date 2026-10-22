@@ -12,7 +12,7 @@
 > In this example i recommend using **Visual Studio**.
 
 - Create a C# Console Application using **.NET 10.0 (LTS)**.
-- Go to [releases](https://github.com/Luca-lua/Microcontrollers/releases/) and download all required libraries. For this setup guide those are Microcontrollers.zip and ScematicEditor.zip.
+- Go to the [latest release](https://github.com/Luca-lua/Microcontrollers/releases/latest) and download all required libraries. For this setup guide those are Microcontrollers.zip and ScematicEditor.zip.
 - Unzip these files and put them in a place where you will find them in the future.
 
 ## 2. Adding libraries
